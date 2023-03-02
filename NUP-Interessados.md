@@ -4,7 +4,7 @@
 * uahauha
 
 
-![nome da imagem](imagens/Captura de tela 2023-03-01 180209.png)
+![nome da imagem](https://github.com/SantanaLauro/SQL-Exemplos/blob/3ec23438abb9bdc4803b9efbf0cf966d2bfcfd4b/imagens/Captura%20de%20tela%202023-03-01%20180209.png)
 
 auahuaha
 
